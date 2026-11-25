@@ -8,6 +8,5 @@ public class P001_FIrst {
 		System.out.println("hello");
 		System.out.println("hello");
 		System.out.println("hello");
-		
 	}
 }

@@ -1,0 +1,11 @@
+package core;
+
+public class P002_DataTypes {
+	public static void main(String[] args) {
+		//numeric-whole -> byte,short,int,long
+		
+		//numeric-decimals -> float,doule
+		//char -> char
+		//boolean -> boolean
+	}
+}
