@@ -1,0 +1,12 @@
+package core;
+
+class ABC{
+	public void show() {
+		System.out.println("show method in abc class");
+	}
+}
+public class P008_UserINput {
+	public static void main(String[] args) {
+		System.out.println("main method");
+	}
+}

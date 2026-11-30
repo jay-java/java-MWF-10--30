@@ -1,5 +1,7 @@
 package core;
 
+import java.util.Scanner;
+
 public class P007_Array {
 	public static void main(String[] args) {
 		int i = 12;
@@ -29,5 +31,23 @@ public class P007_Array {
 			System.out.println("not matched");
 		}
 
+		Scanner sc = new Scanner(System.in);
+		System.out.println("enter size of array : ");
+		int size = sc.nextInt();
+
+		int a[] = new int[size];
+
+		for (int index = 0; index < a.length; index++) {
+			System.out.print("enter element at a[" + index + "] : ");
+			a[index] = sc.nextInt();
+		}
+
+		int min = a[0];
+		for (int index = 1; index < a.length; index++) {
+			if (min > a[index]) {
+				min = a[index];
+			}
+		}
+		System.out.println("Min = " + min);
 	}
 }

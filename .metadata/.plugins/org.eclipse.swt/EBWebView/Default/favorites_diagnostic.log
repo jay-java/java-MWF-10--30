@@ -117,3 +117,23 @@
 2026-11-27 06:17:42.776: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-11-27 06:17:42.776: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-11-27 06:23:21.169: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-30 05:19:47.428: [INFO] CurrentProfilePath: C:\Users\topst\JAVA MWF 10--30\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-30 05:19:47.428: [INFO] Profiles total count: 1
+2026-11-30 05:19:47.428: [INFO] Profile: name=Profile 1 path=C:\Users\topst\JAVA MWF 10--30\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-25T05:08:40.183Z
+2026-11-30 05:19:47.428: [INFO] LastUsedProfileDir: C:\Users\topst\JAVA MWF 10--30\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-30 05:19:47.428: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\topst\JAVA MWF 10--30\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-25T05:08:40.183Z
+2026-11-30 05:19:47.428: [INFO] OnDoneLoading sync enabled: 0
+2026-11-30 05:19:47.428: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-30 05:19:47.428: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-30 05:19:47.428: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-30 06:10:48.843: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-30 06:13:10.829: [INFO] CurrentProfilePath: C:\Users\topst\JAVA MWF 10--30\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-30 06:13:10.829: [INFO] Profiles total count: 1
+2026-11-30 06:13:10.829: [INFO] Profile: name=Profile 1 path=C:\Users\topst\JAVA MWF 10--30\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-25T05:08:40.183Z
+2026-11-30 06:13:10.829: [INFO] LastUsedProfileDir: C:\Users\topst\JAVA MWF 10--30\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-30 06:13:10.829: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\topst\JAVA MWF 10--30\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-25T05:08:40.183Z
+2026-11-30 06:13:10.829: [INFO] OnDoneLoading sync enabled: 0
+2026-11-30 06:13:10.829: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-30 06:13:10.829: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-30 06:13:10.829: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-30 06:27:44.547: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
