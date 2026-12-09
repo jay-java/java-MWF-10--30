@@ -1,0 +1,20 @@
+package core;
+
+class User{
+	
+	//1.default cons
+	User(){
+		
+	}
+	public void showData() {
+		System.out.println("show data function in user class");
+	}
+}
+
+public class P010_Constructor {
+	public static void main(String[] args) {
+		System.out.println("main method");
+		User u = new User();
+		u.showData();
+	}
+}

@@ -1,0 +1,24 @@
+package core;
+
+//OOPS
+//1.Inheritance
+//2.Polymorphism
+//3.Abstraction
+//4.Encapsulation
+
+//1.single
+class A{
+	public void classA() {
+		System.out.println("class A function");
+	}
+}
+class B extends A{
+	public void classB() {
+		System.out.println("class B function");
+	}
+}
+public class P011_Inheritance {
+	public static void main(String[] args) {
+
+	}
+}

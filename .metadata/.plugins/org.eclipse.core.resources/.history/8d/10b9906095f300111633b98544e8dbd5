@@ -1,0 +1,13 @@
+package core;
+
+class User{
+	public void showData() {
+		System.out.println("show data function in user class");
+	}
+}
+
+public class P010_Constructor {
+	public static void main(String[] args) {
+		
+	}
+}
