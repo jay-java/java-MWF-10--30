@@ -1,0 +1,17 @@
+package core;
+
+
+class RBI{
+	
+}
+class HDFC extends RBI{
+	
+}
+class JAVA extends RBI{
+	
+}
+public class P014_Abstraction {
+	public static void main(String[] args) {
+		
+	}
+}

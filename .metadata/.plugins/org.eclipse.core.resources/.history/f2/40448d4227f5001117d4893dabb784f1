@@ -1,0 +1,10 @@
+package core;
+
+public class P011_Static {
+		//static block
+	public static void main(String[] args) {
+		//variable
+		//method
+		
+	}
+}

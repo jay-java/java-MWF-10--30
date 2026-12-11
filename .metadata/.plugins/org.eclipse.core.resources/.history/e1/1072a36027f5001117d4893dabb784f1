@@ -1,0 +1,24 @@
+package core;
+
+class Stu{
+	int id;
+	String name;
+	double per;
+	Stu(int id,String name,double per){
+		this.id = id;
+		this.name = name;
+		this.per = per;
+	}
+	
+	public void showData() {
+		System.out.println("id = "+id+" name = "+name+" per = "+per);
+	}
+}
+public class P011_Static {
+		//static block
+	public static void main(String[] args) {
+		//variable
+		//method
+		
+	}
+}
