@@ -1,0 +1,19 @@
+package core;
+
+class P{
+	int i =10;
+	public void chagne() {
+		i++;
+		System.out.println(i);
+	}
+}
+class C1{
+	public void chagne() {
+		System.out.println("change in child class");
+	}
+}
+public class P016_final {
+	public static void main(String[] args) {
+		
+	}
+}
