@@ -1,0 +1,125 @@
+package core;
+import java.util.Scanner;
+
+public class Menu_Food {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int totalbill = 0;
+		String again;
+		
+		System.out.println("===================== Welcome TO FoodCourt =========================");
+		
+		do {
+		System.out.println("1.Pizza\t\t- 500\n2.Burger\t\t- 250\n3.Sandwich\t- 300\n4.Hotdog\t\t- 350");
+		System.out.println("What do you want to buy?");
+		
+		String choice = sc.next();
+		switch(choice) {
+		case "Pizza":
+		case "pizza":
+		case "1":
+			System.out.println("You Select Pizza");
+			System.out.println("Select Pizza Quantity");
+			int pizzaqty = sc.nextInt();
+			
+			if (pizzaqty <= 0) {
+                System.out.println("Please enter valid quantity");
+                break;
+            }
+			
+			int pizzatot = pizzaqty * 500;
+			totalbill += pizzatot;
+			System.out.println("Add (" +pizzaqty+") Pizza = "+ pizzatot );
+			
+			if (pizzaqty >= 2) {
+			    int pizzagift = pizzaqty / 2;
+			    System.out.println("Congratulations! Free French Fries = " + pizzagift);
+			}
+			
+			break;
+			
+		case "Burger":
+		case "burger":
+		case "2":
+			System.out.println("You Select Burger");
+			System.out.println("Select Burger Quantity");
+			int burgerqty = sc.nextInt();
+			
+			if (burgerqty <= 0) {
+                System.out.println("Please enter valid quantity");
+                break;
+            }
+			
+			int burgertot = burgerqty * 250;
+			totalbill += burgertot;
+			System.out.println("Add (" +burgerqty+") Burger = "+ burgertot );
+			
+			if (burgerqty >= 3) {
+			    int burgergift = burgerqty / 3;
+			    System.out.println("Congratulations! Free French Fries = " + burgergift);
+			}
+			
+			break;
+			
+		case "Sandwich":
+		case "sandwich":
+		case "3":
+			System.out.println("You Select Sandwich");
+			System.out.println("Select Sandwich Quantity");
+			int sandwichqty = sc.nextInt();
+			
+			if (sandwichqty <= 0) {
+                System.out.println("Please enter valid quantity");
+                break;
+            }
+			
+			int sandwichtot = sandwichqty * 300;
+			totalbill += sandwichtot;
+			System.out.println("Add (" +sandwichqty+") Sandwich = "+ sandwichtot );
+			
+			if (sandwichqty >= 3) {
+			    int sandwichgift = sandwichqty / 3;
+			    System.out.println("Congratulations! Free Cold Coffee = " + sandwichgift);
+			}
+			
+			break;
+			
+		case "hotdog":
+		case "Hotdog":
+		case "4":
+			System.out.println("You Select Hotdog");
+			System.out.println("Select Hotdog Quantity");
+			int hotdogqty = sc.nextInt();
+
+            if (hotdogqty <= 0) {
+                System.out.println("Please enter valid quantity");
+                break;
+            }
+            
+			int hotdogtot = hotdogqty * 350;
+			totalbill += hotdogtot;
+			System.out.println("Add (" +hotdogqty+") Hotdog = "+ hotdogtot );
+			
+			if (hotdogqty >= 2) {
+			    int hotdoggift = hotdogqty / 2;
+			    System.out.println("Congratulations! Free Coke = " + hotdoggift);
+			}
+			
+			break;
+			
+		default:
+			
+			System.out.println("Invalid Choice");
+			
+			break;
+		}
+		
+			System.out.println("Current Bill: " + totalbill);
+            System.out.println("Do you want to buy anything else? (y/n)");
+            again = sc.next();
+            
+		}while (again.equals("y") || again.equals("Y"));
+		
+		System.out.println("Final Total Bill: " + totalbill);
+	}
+}

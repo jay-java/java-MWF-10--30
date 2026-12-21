@@ -1,0 +1,12 @@
+package core;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class P019_List {
+	public static void main(String[] args) {
+		//<generics>
+		int a[] = { 1, 2, 3, 4, 5 };
+		ArrayList list = new ArrayList();
+	}
+}

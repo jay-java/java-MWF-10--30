@@ -1,3 +1,5 @@
-2026/12/14-12:22:34.516 774 Reusing MANIFEST C:\Users\topst\JAVA MWF 10--30\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/MANIFEST-000001
-2026/12/14-12:22:34.517 774 Recovering log #3
-2026/12/14-12:22:34.517 774 Reusing old log C:\Users\topst\JAVA MWF 10--30\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/000003.log 
+2026/12/21-12:45:08.072 4a8 Recovering log #117
+2026/12/21-12:45:08.072 4a8 Level-0 table #120: started
+2026/12/21-12:45:08.074 4a8 Level-0 table #120: 124 bytes OK
+2026/12/21-12:45:08.082 4a8 Delete type=0 #117
+2026/12/21-12:45:08.082 4a8 Delete type=3 #115

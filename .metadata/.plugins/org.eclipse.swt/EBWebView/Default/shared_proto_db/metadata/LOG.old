@@ -1,3 +1,14 @@
-2026/12/14-12:19:45.099 455c Reusing MANIFEST C:\Users\topst\JAVA MWF 10--30\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/MANIFEST-000001
-2026/12/14-12:19:45.099 455c Recovering log #3
-2026/12/14-12:19:45.100 455c Reusing old log C:\Users\topst\JAVA MWF 10--30\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/000003.log 
+2026/12/21-12:42:52.700 1754 Recovering log #114
+2026/12/21-12:42:52.700 1754 Level-0 table #116: started
+2026/12/21-12:42:52.702 1754 Level-0 table #116: 124 bytes OK
+2026/12/21-12:42:52.709 1754 Delete type=0 #114
+2026/12/21-12:42:52.709 1754 Delete type=3 #112
+2026/12/21-12:42:52.710 1754 Compacting 4@0 + 1@1 files
+2026/12/21-12:42:52.713 1754 Generated table #118@0: 14 keys, 254 bytes
+2026/12/21-12:42:52.713 1754 Compacted 4@0 + 1@1 files => 254 bytes
+2026/12/21-12:42:52.714 1754 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/21-12:42:52.715 1754 Delete type=2 #105
+2026/12/21-12:42:52.715 1754 Delete type=2 #107
+2026/12/21-12:42:52.715 1754 Delete type=2 #110
+2026/12/21-12:42:52.715 1754 Delete type=2 #113
+2026/12/21-12:42:52.715 1754 Delete type=2 #116

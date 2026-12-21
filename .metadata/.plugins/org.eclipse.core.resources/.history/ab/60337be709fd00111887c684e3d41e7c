@@ -1,0 +1,13 @@
+package core;
+
+class Emp{
+	int id;
+	String name;
+	long contact;
+	double salary;
+}
+public class P020_ListPractical {
+	public static void main(String[] args) {
+		
+	}
+}

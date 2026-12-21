@@ -1,0 +1,28 @@
+package core;
+
+class Emp {
+	int id;
+	String name;
+	long contact;
+	double salary;
+
+	public Emp(int id, String name, long contact, double salary) {
+		super();
+		this.id = id;
+		this.name = name;
+		this.contact = contact;
+		this.salary = salary;
+	}
+
+	@Override
+	public String toString() {
+		return "Emp [id=" + id + ", name=" + name + ", contact=" + contact + ", salary=" + salary + "]";
+	}
+
+}
+
+public class P020_ListPractical {
+	public static void main(String[] args) {
+
+	}
+}

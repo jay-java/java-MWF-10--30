@@ -1,5 +1,7 @@
 package core;
 
+import java.util.Scanner;
+
 public class P009_String {
 	public static void main(String[] args) {
 		char c[] = { 'j', 'a', 'v', 'a' };
@@ -25,5 +27,16 @@ public class P009_String {
 		String s2 = " ";
 		System.out.println(s2.isBlank());
 		System.out.println(s2.isEmpty());
+
+		System.out.println("enter name : ");
+		Scanner sc = new Scanner(System.in);
+		String n = sc.next();
+		System.out.println(n);
+		
+		int i = 12;
+		String iString = String.valueOf(i);
+		
+		String sint = "123";
+		int con_sint = Integer.parseInt(sint);
 	}
 }

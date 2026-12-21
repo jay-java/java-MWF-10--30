@@ -1,0 +1,108 @@
+package core;
+
+package Core;
+
+import java.util.InputMismatchException;
+import java.util.Scanner;
+
+public class FoodOrder {
+    public static void main(String[] args) {
+        String buyMore = "n";
+        int qty;
+        int totalBill = 0;
+        String fName;
+        int free;
+        Scanner sc = new Scanner(System.in);
+
+        try {
+            do {
+                try {
+                    System.out.println("\n======== Menu Card ==========");
+                    System.out.println("1. Pizza - Rs. 500 ");
+                    System.out.println("2. Burger - Rs. 250 ");
+                    System.out.println("3. Sandwich - Rs. 300 ");
+                    System.out.println("4. Hotdog - Rs. 350 ");
+
+                    System.out.print("\nWhat do you want to buy? (Enter name): ");
+                    fName = sc.next();
+
+                    System.out.print("Enter quantity: ");
+                    qty = sc.nextInt();
+
+                    if (qty <= 0) {
+                        throw new IllegalArgumentException("Quantity must be greater than 0.");
+                    }
+
+                    switch (fName) {
+                        case "pizza":
+                        case "Pizza":
+                        case "1":
+                            totalBill += qty * 500;
+                            System.out.println("TotalBill:" + totalBill);
+                            System.out.println("Added " + qty + " Pizza(s).");
+                            if (qty >= 2) {
+                                free = (qty / 2);
+                                System.out.println("Offer: You get " + free + " x French Fries FREE!");
+                            }
+                            break;
+
+                        case "burger":
+                        case "Burger":
+                        case "2":
+                            totalBill += qty * 250;
+                            System.out.println("TotalBill:" + totalBill);
+                            System.out.println("Added " + qty + " Burger(s).");
+                            if (qty >= 3) {
+                                free = (qty / 3);
+                                System.out.println("Offer: You get " + free + " French Fries FREE!");
+                            }
+                            break;
+
+                        case "sandwich":
+                        case "Sandwich":
+                        case "3":
+                            totalBill += qty * 300;
+                            System.out.println("TotalBill:" + totalBill);
+                            System.out.println("Added " + qty + " Sandwich(es).");
+                            if (qty >= 3) {
+                                free = (qty / 3);
+                                System.out.println("Offer: You get " + free + " Cold Coffee(s) FREE!");
+                            }
+                            break;
+
+                        case "hotdog":
+                        case "Hotdog":
+                        case "4":
+                            totalBill += qty * 350;
+                            System.out.println("TotalBill:" + totalBill);
+                            System.out.println("Added " + qty + " Hotdog(s).");
+                            if (qty >= 2) {
+                                free = (qty / 2);
+                                System.out.println("Offer: You get " + free + "x 250ml Coke FREE!");
+                            }
+                            break;
+
+                        default:
+                            System.out.println("Invalid item! Please type pizza, burger, sandwich, or hotdog.");
+                    }
+                } catch (InputMismatchException e) {
+                    System.out.println("Invalid input! Please enter a valid number for quantity.");
+                    sc.nextLine();
+                } catch (IllegalArgumentException e) {
+                    System.out.println(e.getMessage());
+                }
+
+                System.out.print("\nDo you want to buy more? (Y/N): ");
+                buyMore = sc.next();
+            } while (buyMore.equalsIgnoreCase("y"));
+
+            System.out.println("\n=============================");
+            System.out.println("Total Bill: Rs. " + totalBill);
+            System.out.println("Thank you");
+        } catch (Exception e) {
+            System.out.println("Something went wrong: " + e.getMessage());
+        } finally {
+            sc.close();
+        }
+    }
+}
